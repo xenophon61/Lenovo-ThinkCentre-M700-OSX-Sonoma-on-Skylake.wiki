@@ -12,3 +12,4 @@ We'll work with the .rom file present in the ISO version of the FWKTBFA BIOS, fr
 ## Steps to take
 - open the .rom file with UEFITool, and search for the Unicode string "CFG"
 - should look something like this:
+![](https://lycabettus.files.wordpress.com/2023/12/pasted-graphic.jpg)
