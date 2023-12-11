@@ -1,1 +1,0 @@
-It does NOT accept NVME drives. Use johngalea's [blog post](https://johngalea.wordpress.com/2023/03/10/lenovo-tiny-m700-hackintosh/) for reference.
