@@ -13,3 +13,6 @@ We'll work with the .rom file present in the ISO version of the FWKTBFA BIOS, fr
 - open the .rom file with UEFITool, and search for the Unicode string "CFG"
 - should look something like this:
 ![](https://lycabettus.files.wordpress.com/2023/12/pasted-graphic.jpg)
+- right click on Setup and select "Save as is" (to a .ffs file)
+- then use this command
+`sudo ./ifrextractor /Users/<yourusername>/Downloads/File_DXE_driver_Setup_Setup.ffs`
