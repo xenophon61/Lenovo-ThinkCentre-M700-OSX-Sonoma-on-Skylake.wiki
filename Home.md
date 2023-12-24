@@ -42,6 +42,14 @@ We'll work with the .rom file present in the ISO version of the FWKTBFA BIOS, fr
 P.S. I followed the same procedure to change the "XHCI Disable Compliance Mode" (offset 0x659), to "1", during my ―desperate― attempts to fix sleep; don't know if it helps, but here's the relevant section from the BIOS disassembly:
 
 `OneOf Prompt: "XHCI Disable Compliance Mode", Help: "Options to disable Compliance Mode. `
+
+`Default is FALSE to not disable Compliance Mode. `
+
+`Set TRUE to disable Compliance Mode.`
+
+`QuestionFlags: 0x10, QuestionId: 0x555, VarStoreId: 0x1, VarOffset: 0x659, Flags: 0$`
+
+`OneOf Prompt: "XHCI Disable Compliance Mode", Help: "Options to disable Compliance Mode. `
 `Default is FALSE to not disable Compliance Mode. `
 `Set TRUE to disable Compliance Mode.", `
 `QuestionFlags: 0x10, QuestionId: 0x555, VarStoreId: 0x1, VarOffset: 0x659, Flags: 0$`
