@@ -8,4 +8,4 @@ ACPI/SSDT-PTS.aml
 - it is paired with an ACPI patch ("change _PTS to XPTS") 
 
 ACPI/SSDT-GPRW.aml
-- explained in Dortania's [GPRW/UPRW/LANC Instant Wake Patch] (https://dortania.github.io/OpenCore-Post-Install/usb/misc/instant-wake.html)
+- explained in Dortania's [GPRW/UPRW/LANC Instant Wake Patch](https://dortania.github.io/OpenCore-Post-Install/usb/misc/instant-wake.html)
