@@ -50,3 +50,5 @@ P.S. I followed the same procedure to change the "XHCI Disable Compliance Mode" 
                 `End`
 
 Hope this information helps. BTW I've used the same procedure for a ThinkPad Yoga, with success. Credits belong to [Dortania](https://dortania.github.io/OpenCore-Post-Install/misc/msr-lock.html#what-is-cfg-lock) and the whole OSX86 community!
+
+Source: [Fixing CFG Lock](https://dortania.github.io/OpenCore-Post-Install/misc/msr-lock.html)
