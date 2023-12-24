@@ -1,4 +1,4 @@
-In no particular order, based on my notes trying to solve the sleep issue. When appropriate, headings correspond to the OC config.plist.
+In no particular order, based on my notes trying to solve the sleep issue. When appropriate, headings correspond to the OC config.plist. Some are disabled, but included in this list, in case one wants to attempt using them (e.g. keyboard wake). Asterisks denote procedures/settings that I consider critical in solving the wake from sleep issue under hibernatemode=25.
 
 BIOS
 - CSM should be enabled
@@ -11,3 +11,20 @@ ACPI/SSDT-PTS.aml
 ACPI/SSDT-GPRW.aml
 - explained in Dortania's [GPRW/UPRW/LANC Instant Wake Patch](https://dortania.github.io/OpenCore-Post-Install/usb/misc/instant-wake.html)
 - this, too, is paired with an ACPI patch ("change Method(GPRW,2,N) to XPRW, pair with SSDT-GPRW.aml")
+
+ACPI/SSDT-EC.aml
+- IIRC, this is Dortania vanilla
+
+ACPI/SSDT-HPET.aml
+- <will update>
+
+ACPI/SSDT-USBX.aml (disabled)
+- I read that it's not necessary with a proper USBports kext, so I disabled it
+
+ACPI/SSDT-USBW.aml (disabled)
+- part of the single-keypress wake solution offered by [Dortania](https://dortania.github.io/OpenCore-Post-Install/usb/misc/keyboard.html#method-1-add-wake-type-property-recommended)
+- abandoned early on to encourage wake by power-button
+- paired with USBWakeFixup.kext, which, too, is disabled
+
+Booter/Quirks
+- DiscardHibernateMap: set to TRUE*
