@@ -1,3 +1,4 @@
-My discoveries, in no particular order:
+My discoveries, in chronological order:
 
-CSM should be enabled for hibernation to work.
+Christmas, 2023
+- CSM should be enabled for hibernation to work.
