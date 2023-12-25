@@ -34,6 +34,8 @@ In no particular order, based on my notes trying to solve the sleep issue. When 
 - note that Intel bluetooth kexts are disabled (just the BluetoolFixup.kext is active, as it prevents an annoying dialog at startup)
 - [RTCMemoryFixup.kext](https://github.com/acidanthera/RTCMemoryFixup); note that no boot args are used
 
+## Kernel/Patch
 ## Kernel/Quirks
 
 ## disabling RTC wakes
+This has been described very eloquently by [JayMonkey](https://www.tonymacx86.com/threads/solved-ventura-random-scheduled-pm-wake-from-sleep.323359/post-2387982), and involves some steps to create a new powerd.plist
