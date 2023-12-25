@@ -32,5 +32,6 @@ Booter/Quirks
 Kernel/Add
 - please open the EFI folder and see
 - note that Intel bluetooth kexts are disabled (just the BluetoolFixup.kext is active, as it prevents an annoying dialog at startup)
+- [RTCMemoryFixup.kext](https://github.com/acidanthera/RTCMemoryFixup)
 
 Kernel/Quirks
