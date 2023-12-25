@@ -42,9 +42,11 @@ In no particular order, based on my notes trying to solve the sleep issue. When 
 
 ## NVRAM/Add/7C436110-AB2A-4BBB-A880-FE41995C9F82/boot-args
 `igfxagdc=0 revpatch=sbvmm forceRenderStandby=0 igfxonln=1 keepsyms=1 -amfipassbeta swd_panic=1 hbfx-ahbm=1 darkwake=0 -noDC9  -liludbgall -hbfxdbg -btlfxallowanyaddr`
+- note that the NVRAM/Delete section is also important
 
 ## NVRAM/Add/4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102/revpatch
-- "sbvmm" is required here (as per the revpatch)
+- "sbvmm" is required here (coupled with RestrictEvents.kext)
+- please note the NVRAM/Delete section
 
 ## UEFI/ReservedMemory
 - I've included the patch to "Fix black screen after hibernation", as per this Acidanthera bugtracker [post](https://github.com/acidanthera/bugtracker/issues/2302); forgot to enable it, and things seem to be OK without it.
