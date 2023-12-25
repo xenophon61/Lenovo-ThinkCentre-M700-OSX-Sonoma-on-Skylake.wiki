@@ -1,11 +1,11 @@
 In no particular order, based on my notes trying to solve the sleep issue. When appropriate, headings correspond to the OC config.plist. Some are disabled, but included in this list, in case one wants to attempt using them (e.g. keyboard wake). Asterisks denote procedures/settings that I consider critical in solving the wake from sleep issue under hibernatemode=25.
 
-BIOS
+[BIOS](https://github.com/xenophon61/Lenovo-ThinkCentre-M700-OSX-Sonoma-on-Skylake/wiki/BIOS-settings)
 - CSM should be enabled
 - CFG-Lock and XHCI should be modified using modgrubShell
 
 ACPI/SSDT-PTS.aml
-- this is based on a note by (the very knowledgable) [deeveedee](https://www.insanelymac.com/forum/topic/352500-solved-debugging-intermittent-sleep-problems-when-using-weg-boot-arg-igfxfw2-with-hp-elitedesk-800-g4g5-mini/#comment-2788145)
+- this is based on an insanelymac post by (the very knowledgable) [deeveedee](https://www.insanelymac.com/forum/topic/352500-solved-debugging-intermittent-sleep-problems-when-using-weg-boot-arg-igfxfw2-with-hp-elitedesk-800-g4g5-mini/#comment-2788145)
 - it is paired with an ACPI patch ("change _PTS to XPTS") 
 
 ACPI/SSDT-GPRW.aml
@@ -27,4 +27,10 @@ ACPI/SSDT-USBW.aml (disabled)
 - paired with USBWakeFixup.kext, which, too, is disabled
 
 Booter/Quirks
-- DiscardHibernateMap: set to TRUE*
+- DiscardHibernateMap: set to TRUE; this, I think, is critical for wake, but will keep testing*
+
+Kernel/Add
+- please open the EFI folder and see
+- note that Intel bluetooth kexts are disabled (just the BluetoolFixup.kext is active, as it prevents an annoying dialog at startup)
+
+Kernel/Quirks
