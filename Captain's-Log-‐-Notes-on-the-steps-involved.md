@@ -1,5 +1,5 @@
 In no particular order, based on my notes trying to solve the sleep issue. When appropriate, headings correspond to the OC config.plist. Some are disabled, but included in this list, in case one wants to attempt using them (e.g. keyboard wake). 
-Asterisks denote procedures/settings that I consider critical in solving the wake from sleep issue under hibernatemode=25. Final comment: the setup as described just works. I do not have the time to test each individual item described here (i.e. whether it is required).
+Final comment: the setup as described just works. I do not have the time to test each individual item described here (i.e. whether it is required).
 
 ## [BIOS](https://github.com/xenophon61/Lenovo-ThinkCentre-M700-OSX-Sonoma-on-Skylake/wiki/BIOS-settings)
 - CSM should be enabled
@@ -39,7 +39,7 @@ Asterisks denote procedures/settings that I consider critical in solving the wak
 - enabled "__ZN8AppleRTC18setupDateTimeAlarmEPK11RTCDateTime" from Dortania's Opencore sample.plist, to disable RTC wake scheduling
 
 ## Kernel/Quirks
-- ThirdPartyDrives set to FALSE; had a lot of trouble with this enabled (which would make sense, as it is supposed to facilitate hibernation); note that my boot drive is an m2.SATA, though.
+- ThirdPartyDrives* set to FALSE; had a lot of trouble with this enabled (which would make sense, as it is supposed to facilitate hibernation); note that my boot drive is an m2.SATA, though.
 
 ## NVRAM/Add/7C436110-AB2A-4BBB-A880-FE41995C9F82/boot-args
 `igfxagdc=0 revpatch=sbvmm forceRenderStandby=0 igfxonln=1 keepsyms=1 -amfipassbeta swd_panic=1 hbfx-ahbm=1 darkwake=0 -noDC9  -liludbgall -hbfxdbg -btlfxallowanyaddr`
@@ -54,3 +54,5 @@ Asterisks denote procedures/settings that I consider critical in solving the wak
 
 ## disabling RTC wakes in Sonoma proper
 This has been described very eloquently by [JayMonkey](https://www.tonymacx86.com/threads/solved-ventura-random-scheduled-pm-wake-from-sleep.323359/post-2387982), and involves some steps to create a new powerd.plist. 
+
+*asterisks denote procedures/settings that I consider critical in solving the wake from sleep issue under hibernatemode=25 and/or system stability.
