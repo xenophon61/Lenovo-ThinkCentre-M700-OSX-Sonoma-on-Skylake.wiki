@@ -40,8 +40,14 @@ In no particular order, based on my notes trying to solve the sleep issue. When 
 ## Kernel/Quirks
 - ThirdPartyDrives set to FALSE; had a lot of trouble with this enabled (which would make sense, as it is supposed to facilitate hibernation); note that my boot drive is an m2.SATA, though.
 
-## boot args
+## NVRAM/Add/7C436110-AB2A-4BBB-A880-FE41995C9F82/boot-args
 `igfxagdc=0 revpatch=sbvmm forceRenderStandby=0 igfxonln=1 keepsyms=1 -amfipassbeta swd_panic=1 hbfx-ahbm=1 darkwake=0 -noDC9  -liludbgall -hbfxdbg -btlfxallowanyaddr`
+
+## NVRAM/Add/4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102/revpatch
+- "sbvmm" is required here (as per the revpatch)
+
+## UEFI/ReservedMemory
+- I've included the patch to "Fix black screen after hibernation", as per this Acidanthera bugtracker [post](https://github.com/acidanthera/bugtracker/issues/2302); forgot to enable it, and things seem to be OK without it.
 
 ## disabling RTC wakes in Sonoma proper
 This has been described very eloquently by [JayMonkey](https://www.tonymacx86.com/threads/solved-ventura-random-scheduled-pm-wake-from-sleep.323359/post-2387982), and involves some steps to create a new powerd.plist. 
