@@ -55,4 +55,4 @@ Final comment: the setup as described just works. I do not have the time to test
 ## disabling RTC wakes in Sonoma proper
 This has been described very eloquently by [JayMonkey](https://www.tonymacx86.com/threads/solved-ventura-random-scheduled-pm-wake-from-sleep.323359/post-2387982), and involves some steps to create a new powerd.plist. 
 
-*asterisks denote procedures/settings that I consider critical in solving the wake from sleep issue under hibernatemode=25 and/or system stability.
+*asterisks denote procedures/settings that I consider critical in solving the wake from sleep issue (under hibernatemode=25) and/or system stability.
