@@ -16,7 +16,7 @@ ACPI/SSDT-EC.aml
 - IIRC, this is Dortania vanilla
 
 ACPI/SSDT-HPET.aml
-- <will update>
+- trying to remember where I got this; will update
 
 ACPI/SSDT-USBX.aml (disabled)
 - I read that it's not necessary with a proper USBports kext, so I disabled it
