@@ -1,5 +1,8 @@
-In no particular order, based on my notes trying to solve the sleep issue. When appropriate, headings correspond to the OC config.plist. Some are disabled, but included in this list, in case one wants to attempt using them (e.g. keyboard wake). 
-Final comment: the setup as described just works. I do not have the time to test each individual item described here (i.e. whether it is required).
+In no particular order, based on my notes trying to solve the sleep issue. When appropriate, headings correspond to the OC config.plist. 
+
+Some are disabled, but included in this list, in case one wants to attempt using them (e.g. keyboard wake). 
+
+Final comment: the setup as outlined just works. I do not have the time to test each individual item described here (i.e. whether it is required).
 
 ## [BIOS](https://github.com/xenophon61/Lenovo-ThinkCentre-M700-OSX-Sonoma-on-Skylake/wiki/BIOS-settings)
 - CSM should be enabled
