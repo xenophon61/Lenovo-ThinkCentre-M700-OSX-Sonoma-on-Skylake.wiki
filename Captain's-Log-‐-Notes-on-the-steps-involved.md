@@ -8,32 +8,32 @@ In no particular order, based on my notes trying to solve the sleep issue. When 
 - this is based on an insanelymac post by (the very knowledgable) [deeveedee](https://www.insanelymac.com/forum/topic/352500-solved-debugging-intermittent-sleep-problems-when-using-weg-boot-arg-igfxfw2-with-hp-elitedesk-800-g4g5-mini/#comment-2788145)
 - it is paired with an ACPI patch ("change _PTS to XPTS") 
 
-ACPI/SSDT-GPRW.aml
+## ACPI/SSDT-GPRW.aml
 - explained in Dortania's [GPRW/UPRW/LANC Instant Wake Patch](https://dortania.github.io/OpenCore-Post-Install/usb/misc/instant-wake.html)
 - this, too, is paired with an ACPI patch ("change Method(GPRW,2,N) to XPRW, pair with SSDT-GPRW.aml")
 
-ACPI/SSDT-EC.aml
+## ACPI/SSDT-EC.aml
 - IIRC, this is Dortania vanilla
 
-ACPI/SSDT-HPET.aml
+## ACPI/SSDT-HPET.aml
 - trying to remember where I got this; will update
 
-ACPI/SSDT-USBX.aml (disabled)
+## ACPI/SSDT-USBX.aml (disabled)
 - I read that it's not necessary with a proper USBports kext, so I disabled it
 
-ACPI/SSDT-USBW.aml (disabled)
+## ACPI/SSDT-USBW.aml (disabled)
 - part of the single-keypress wake solution offered by [Dortania](https://dortania.github.io/OpenCore-Post-Install/usb/misc/keyboard.html#method-1-add-wake-type-property-recommended)
 - abandoned early on to encourage wake by power-button
 - paired with USBWakeFixup.kext, which, too, is disabled
 
-Booter/Quirks
+## Booter/Quirks
 - DiscardHibernateMap: set to TRUE; this, I think, is critical for wake, but will keep testing*
 
-Kernel/Add
+## Kernel/Add
 - please open the EFI folder and see
 - note that Intel bluetooth kexts are disabled (just the BluetoolFixup.kext is active, as it prevents an annoying dialog at startup)
 - [RTCMemoryFixup.kext](https://github.com/acidanthera/RTCMemoryFixup); note that no boot args are used
 
-Kernel/Quirks
+## Kernel/Quirks
 
 ## disabling RTC wakes
